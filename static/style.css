@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #0F172A;
+    color: #F8FAFC;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #0F172A;
+    border-bottom: 1px solid #1E293B;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #6366F1;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #94A3B8;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #F8FAFC;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #94A3B8;
+}
+
+/* Planner Section */
+.planner {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* Card */
+.card, .result-card {
+    background: #1E293B;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    background: #0F172A;
+    color: white;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4F46E5;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6366F1;
+}
+
+.result-card {
+    width: 500px;
+    white-space: pre-wrap;
+}
